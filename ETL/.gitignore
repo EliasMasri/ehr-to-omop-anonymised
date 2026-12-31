@@ -1,0 +1,16 @@
+# Database files: Git should never upload these
+*.db
+
+# Files Python makes for itself
+__pycache__/
+.venv/
+
+# Log files
+*.log
+
+# Passwords and settings
+*.env
+
+try.py
+
+make_fake_data_2.py
